@@ -1840,7 +1840,7 @@ describe('Test GlossaryTermTab component', () => {
           expect.objectContaining({
             q: 'acme',
             fields:
-              'relatedTerms,reviewers,owners,tags,usageCount,domains,extension,childrenCount',
+              'relatedTerms,reviewers,owners,tags,usageCount,domains,extension,childrenCount,effectiveProperties',
           })
         );
         expect(screen.getByTestId('ACME:Platform data')).toBeInTheDocument();
